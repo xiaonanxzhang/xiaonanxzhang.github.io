@@ -1,9 +1,18 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"ICML":
+  color: "#5b4b8a"
+"UAI":
+  color: "#356a8a"
+"CHASE":
+  color: "#8a4f5f"
+"Smart Health":
+  color: "#8a4f5f"
+"INFOCOM":
+  color: "#255f85"
+"IEEE S&P":
+  color: "#6b4d7a"
+"MobiSys":
+  color: "#2f6f62"
+"MobiHoc":
+  color: "#2f6f62"
+"HotMobile":
+  color: "#2f6f62"
